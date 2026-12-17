@@ -1,5 +1,20 @@
 # Super Bomberman 2 Recomp
 
+<p align="center"><img src="docs/media/banner.svg" alt="Super Bomberman 2  Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: SNES" src="https://img.shields.io/badge/original-SNES-7664a7?style=flat-square">
+  <img alt="published binaries: Windows x64" src="https://img.shields.io/badge/published%20binaries-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/RetroPortingToolKit/snesrecomp"><img alt="framework: SNESRecomp" src="https://img.shields.io/badge/framework-SNESRecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="project license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/project%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Preview" src="https://img.shields.io/badge/status-Preview-b38a42?style=flat-square">
+  <a href="https://github.com/Zaxaerith/SuperBomberman2Recomp/releases"><img alt="Published release (including previews)" src="https://img.shields.io/github/v/release/Zaxaerith/SuperBomberman2Recomp?style=flat-square&amp;include_prereleases"></a>
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/SuperBomberman2Recomp/releases">Downloads &amp; releases</a> · <a href="https://github.com/Zaxaerith/SuperBomberman2Recomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM · See verified scope below</p>
+
+---
+
 A native Windows x64 recompilation of **Super Bomberman 2** (USA), built on [SNESRecomp](https://github.com/RetroPortingToolKit/snesrecomp) and [recomp-ui](https://github.com/RetroPortingToolKit/recomp-ui).
 
 > [!IMPORTANT]
@@ -169,4 +184,4 @@ The resulting executable will be located at `build/SuperBomberman2SNESRecomp.exe
 - **recomp-ui & Dear ImGui**: MIT License
 - **Simple DirectMedia Layer (SDL2)**: zlib License
 - **Fonts & Typography**: SIL Open Font License 1.1 / CC BY-SA 4.0
-- See [`THIRD_PARTY_LICENSES.md`](file:///D:/Project/GameRecomp/SuperBomberman2Recomp/THIRD_PARTY_LICENSES.md) for full licensing terms and copyright notices.
+- See [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for full licensing terms and copyright notices.
